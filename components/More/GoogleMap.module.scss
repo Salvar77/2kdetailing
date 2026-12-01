@@ -1,5 +1,86 @@
+@import "../../styles/colors";
+
 .mapWrapper {
   display: flex;
   flex-direction: column;
   align-items: center;
+  width: 100%;
+}
+
+.consentPlaceholder {
+  width: 100%;
+  min-height: 300px;
+  padding: 3.2rem 2rem;
+  background: linear-gradient(135deg, #12151c 0%, $new-black 100%);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 0.8rem;
+}
+
+.placeholderTitle {
+  font-size: 2rem;
+  font-weight: 700;
+  color: $white-smooth;
+}
+
+.placeholderAddress {
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: $red-main;
+}
+
+.placeholderText {
+  font-size: 1.45rem;
+  color: $grey-smooth;
+  max-width: 520px;
+  line-height: 1.5;
+  margin-top: 0.4rem;
+}
+
+.placeholderActions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.2rem;
+  margin-top: 1.4rem;
+}
+
+.consentButton {
+  font-family: inherit;
+  font-size: 1.45rem;
+  font-weight: 600;
+  padding: 1.1rem 2.2rem;
+  border-radius: 10px;
+  border: none;
+  background: $red-main;
+  color: $white-smooth;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+
+  &:hover {
+    background: darken($red-main, 8%);
+    transform: translateY(-2px);
+  }
+}
+
+.externalLink {
+  font-size: 1.45rem;
+  font-weight: 600;
+  padding: 1.1rem 2.2rem;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: $white-smooth;
+  background: rgba(255, 255, 255, 0.05);
+  transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
+
+  &:hover {
+    border-color: $red-main;
+    background: rgba(255, 255, 255, 0.1);
+    transform: translateY(-2px);
+  }
 }

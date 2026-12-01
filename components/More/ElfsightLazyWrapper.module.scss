@@ -1,7 +1,8 @@
 @import "../../styles/colors";
 
 .placeholder {
-  min-height: 200px;
+  min-height: 240px;
+  padding: 3.6rem 2rem;
   text-align: center;
   background-color: $new-black;
   margin: 0 auto;
@@ -9,16 +10,63 @@
   flex-direction: column;
   justify-content: center;
   align-items: center;
+  gap: 1rem;
 }
 
 .placeholderTitle {
-  margin: 0 0 5px;
-  font-size: 1.2rem;
+  margin: 0;
+  font-size: 2.2rem;
+  font-weight: 700;
   color: $white-smooth;
 }
 
 .placeholderText {
   margin: 0;
-  font-size: 1rem;
+  font-size: 1.5rem;
+  color: $grey-smooth;
+  max-width: 540px;
+  line-height: 1.5;
+}
+
+.placeholderActions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.2rem;
+  margin-top: 1.2rem;
+}
+
+.consentButton {
+  font-family: inherit;
+  font-size: 1.45rem;
+  font-weight: 600;
+  padding: 1.1rem 2.2rem;
+  border-radius: 10px;
+  border: none;
+  background: $red-main;
   color: $white-smooth;
+  cursor: pointer;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+
+  &:hover {
+    background: darken($red-main, 8%);
+    transform: translateY(-2px);
+  }
+}
+
+.externalLink {
+  font-size: 1.45rem;
+  font-weight: 600;
+  padding: 1.1rem 2.2rem;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: $white-smooth;
+  background: rgba(255, 255, 255, 0.05);
+  transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
+
+  &:hover {
+    border-color: $red-main;
+    background: rgba(255, 255, 255, 0.1);
+    transform: translateY(-2px);
+  }
 }

@@ -164,7 +164,7 @@ export default function RootLayout({ children }) {
             src="https://consent.cookiebot.com/uc.js"
             data-cbid={process.env.NEXT_PUBLIC_COOKIEBOT_ID}
             data-culture="PL"
-            defer
+            type="text/javascript"
           />
         )}
       </head>
