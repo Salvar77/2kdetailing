@@ -135,14 +135,52 @@ const jsonLd = {
 export default function RootLayout({ children }) {
   return (
     <html lang="pl" className={kanit.variable}>
+      <head>
+        <script
+          id="google-consent-default"
+          data-cookieconsent="ignore"
+          dangerouslySetInnerHTML={{
+            __html: `
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){window.dataLayer.push(arguments);}
+              gtag('consent', 'default', {
+                ad_personalization: 'denied',
+                ad_storage: 'denied',
+                ad_user_data: 'denied',
+                analytics_storage: 'denied',
+                functionality_storage: 'denied',
+                personalization_storage: 'denied',
+                security_storage: 'granted',
+                wait_for_update: 500
+              });
+              gtag('set', 'ads_data_redaction', true);
+              gtag('set', 'url_passthrough', true);
+            `,
+          }}
+        />
+        {process.env.NEXT_PUBLIC_COOKIEBOT_ID && (
+          <script
+            id="Cookiebot"
+            src="https://consent.cookiebot.com/uc.js"
+            data-cbid={process.env.NEXT_PUBLIC_COOKIEBOT_ID}
+            data-culture="PL"
+            defer
+          />
+        )}
+      </head>
       <body>
         {process.env.NEXT_PUBLIC_GOOGLE_ADS_ID && (
           <>
             <Script
               src={`https://www.googletagmanager.com/gtag/js?id=${process.env.NEXT_PUBLIC_GOOGLE_ADS_ID}`}
               strategy="afterInteractive"
+              data-cookieconsent="ignore"
             />
-            <Script id="google-analytics" strategy="afterInteractive">
+            <Script
+              id="google-analytics"
+              strategy="afterInteractive"
+              data-cookieconsent="ignore"
+            >
               {`
                 window.dataLayer = window.dataLayer || [];
                 function gtag(){window.dataLayer.push(arguments);}
