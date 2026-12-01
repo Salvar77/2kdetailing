@@ -165,6 +165,7 @@ export default function RootLayout({ children }) {
             data-cbid={process.env.NEXT_PUBLIC_COOKIEBOT_ID}
             data-culture="PL"
             type="text/javascript"
+            async
           />
         )}
       </head>
