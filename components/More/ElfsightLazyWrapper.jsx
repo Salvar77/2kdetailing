@@ -32,7 +32,7 @@ export default function ElfsightLazyWrapper() {
   }, []);
 
   return (
-    <div ref={wrapperRef}>
+    <div ref={wrapperRef} className={classes.wrapper}>
       {visible && hasConsent ? (
         <ElfsightWidget />
       ) : (

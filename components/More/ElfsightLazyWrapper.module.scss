@@ -1,6 +1,13 @@
 @import "../../styles/colors";
 
+.wrapper {
+  position: relative;
+  z-index: 3;
+  isolation: isolate;
+}
+
 .placeholder {
+  position: relative;
   min-height: 240px;
   padding: 3.6rem 2rem;
   text-align: center;
