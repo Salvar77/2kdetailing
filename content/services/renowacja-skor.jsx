@@ -6,7 +6,7 @@ import skoryImg from "../../assets/images/wlasciciel-2k-auto-detailing-renowacja
 
 export const meta = {
   title: "Renowacja Skór Samochodowych Opole",
-  seoTitle: "Renowacja Skór Samochodowych",
+  seoTitle: "Renowacja Skór Opole – Tapicerka Skórzana",
   description:
     "Profesjonalna renowacja i czyszczenie tapicerki skórzanej w Opolu (system Colourlock). Usuwamy przetarcia, pęknięcia i przywracamy fabryczny kolor skór.",
   hero: skoryImg,

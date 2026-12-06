@@ -5,7 +5,7 @@ import wnetrzeImg from "../../assets/images/wlasciciel-2k-auto-detailing-detaili
 
 export const meta = {
   title: "Czyszczenie Wnętrza Samochodu Opole",
-  seoTitle: "Czyszczenie i Detailing Wnętrza Auta",
+  seoTitle: "Detailing i Czyszczenie Wnętrza Opole",
   description:
     "Kompleksowe czyszczenie i detailing wnętrza samochodu w Opolu. Pędzelkowanie detali, czyszczenie kokpitu, ozonowanie i matowe zabezpieczenie plastików.",
   hero: wnetrzeImg,

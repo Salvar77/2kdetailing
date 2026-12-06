@@ -98,14 +98,14 @@ const gallerySlugs = [
   "przyciemnianie-szyb",
 ];
 
-export default function sitemap() {
-  const today = new Date();
+const SITE_LAST_MODIFIED = new Date("2026-12-06T00:00:00.000Z");
 
-  // Statyczne trasy
+export default function sitemap() {
+  // Statyczne trasy (stała data zamiast new Date(), żeby każdy build nie resetował lastmod)
   const staticEntries = staticRoutes.map(
     ({ path, priority, changeFrequency }) => ({
       url: `${BASE_URL}${path}`,
-      lastModified: today,
+      lastModified: SITE_LAST_MODIFIED,
       changeFrequency,
       priority,
     }),
@@ -123,7 +123,7 @@ export default function sitemap() {
   // Dynamiczne wpisy galerii
   const galleryEntries = gallerySlugs.map((slug) => ({
     url: `${BASE_URL}/galeria/${slug}`,
-    lastModified: today,
+    lastModified: SITE_LAST_MODIFIED,
     changeFrequency: "monthly",
     priority: 0.7,
   }));

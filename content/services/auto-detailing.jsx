@@ -5,7 +5,7 @@ import Link from "next/link";
 
 export const meta = {
   title: "Kompleksowy Auto Detailing Opole",
-  seoTitle: "Pakiet Kompleksowy – Pełna Odnowa Auta",
+  seoTitle: "Auto Detailing Opole – Pakiet Kompleksowy",
   description:
     "Kompleksowy pakiet auto detailingu w Opolu – pełna metamorfoza samochodu od A do Z: wieloetapowa korekta lakieru, ceramika lub PPF oraz detailing wnętrza.",
   hero: "/images/auto-detailing-lexus-is-studio-2k-opole.webp",

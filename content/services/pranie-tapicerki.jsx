@@ -4,7 +4,7 @@ import classes from "../../app/oferta/[slug]/page.module.scss";
 
 export const meta = {
   title: "Pranie Tapicerki Samochodowej Opole",
-  seoTitle: "Pranie Tapicerki Samochodowej",
+  seoTitle: "Pranie Tapicerki Samochodowej Opole",
   description:
     "Ekstrakcyjne pranie tapicerki samochodowej w Opolu. Usuwamy głębokie plamy, alergeny i zapachy (ozonowanie w standardzie) oraz impregnujemy tkaniny.",
   hero: "/pranie-tapicerki-czyszczenie-wnetrza-opole-po.jpg",
