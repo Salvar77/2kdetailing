@@ -14,6 +14,12 @@ export const meta = {
   slug: "regeneracja-reflektorow",
   faq: [
     {
+      question:
+        "Polerowanie a regeneracja reflektorów – czym się różnią i kiedy wystarczy samo polerowanie?",
+      answer:
+        "Pełna regeneracja reflektorów to naprawa wnętrza lampy, obejmująca m.in. jej rozklejenie, metalizację wypalonych odbłyśników, naprawę soczewek lub wymianę klosza. Polerowanie reflektorów to natomiast odnowienie zewnętrznej powierzchni klosza (szlifowanie, polerowanie i zabezpieczenie powłoką UV lub folią PPF) bez ingerencji w środek i szczelność lampy. Jeśli problemem jest wyłącznie pożółkły, matowy lub porysowany od zewnątrz klosz, w pełni wystarcza samo polerowanie – i właśnie taką usługę wykonujemy w 2K Auto Detailing w Opolu (nie wykonujemy rozklejania lamp ani regeneracji odbłyśników).",
+    },
+    {
       question: "Czy polerowanie reflektorów jest trwałe?",
       answer:
         "Tak, pod warunkiem zastosowania profesjonalnej powłoki ochronnej z filtrem UV. W 2K Auto Detailing zawsze zabezpieczamy odnowione reflektory wysokiej jakości powłoką, która chroni przed żółknięciem i matowieniem nawet przez 2-3 lata. Bez tej warstwy reflektory mogą wrócić do pierwotnego stanu w ciągu kilku miesięcy.",
@@ -319,6 +325,26 @@ export default function PolerowanieReflektorowPage() {
           najczęstsze wątpliwości naszych klientów.
         </p>
         <div className={classes.faqListWrapper}>
+          <details className={classes.faqItem}>
+            <summary className={classes.faqSummary}>
+              Polerowanie a regeneracja reflektorów – czym się różnią i kiedy
+              wystarczy samo polerowanie?
+            </summary>
+            <p className={classes.faqAnswer}>
+              Pełna <strong>regeneracja reflektorów</strong> to naprawa wnętrza
+              lampy, obejmująca m.in. jej rozklejenie, metalizację wypalonych
+              odbłyśników, naprawę soczewek lub wymianę klosza.{" "}
+              <strong>Polerowanie reflektorów</strong> to natomiast odnowienie
+              zewnętrznej powierzchni klosza (szlifowanie, polerowanie i
+              zabezpieczenie powłoką UV lub folią PPF) bez ingerencji w środek i
+              szczelność lampy. Jeśli problemem jest wyłącznie pożółkły, matowy
+              lub porysowany od zewnątrz klosz, w pełni wystarcza samo
+              polerowanie – i właśnie taką usługę wykonujemy w{" "}
+              <strong>2K Auto Detailing w Opolu</strong> (nie wykonujemy
+              rozklejania lamp ani regeneracji odbłyśników).
+            </p>
+          </details>
+
           <details className={classes.faqItem}>
             <summary className={classes.faqSummary}>
               Czy polerowanie reflektorów jest trwałe?
