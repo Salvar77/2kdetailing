@@ -4,7 +4,7 @@ import "./globals.scss";
 import LayoutClient from "../components/More/LayoutClient";
 
 const kanit = Kanit({
-  weight: ["100", "200", "300", "400", "500", "600", "700", "800", "900"],
+  weight: ["400", "500", "600", "700", "800", "900"],
   subsets: ["latin", "latin-ext"],
   display: "swap",
   variable: "--font-kanit",
@@ -91,8 +91,8 @@ const jsonLd = {
   },
   geo: {
     "@type": "GeoCoordinates",
-    latitude: 50.672357,
-    longitude: 17.985561,
+    latitude: 50.661787,
+    longitude: 17.90142,
   },
   openingHoursSpecification: [
     {

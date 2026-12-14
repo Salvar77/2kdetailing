@@ -27,9 +27,9 @@ const ContactContent = () => (
     whileInView="show"
     viewport={{ once: true, amount: 0.3 }}
   >
-    <motion.h1 className={classes.contactContent__h1} variants={textVariant(0)}>
+    <motion.h2 className={classes.contactContent__h1} variants={textVariant(0)}>
       Skontaktuj się z 2K Auto Detailing – Opole
-    </motion.h1>
+    </motion.h2>
     <div className={classes.contactContent__textWrapper}>
       <motion.p variants={fadeIn("up", "spring", 0.2, 0.7)}>
         Cześć! Jesteśmy <span className={classes.bold}>2K Auto Detailing</span>{" "}

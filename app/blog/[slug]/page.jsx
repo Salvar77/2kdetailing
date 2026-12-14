@@ -7,6 +7,17 @@ import CtaSection from "../../../components/More/Cta";
 import BlogOpinions from "../../../components/More/BlogOpinions";
 import classes from "./page.module.scss";
 
+const BASE_URL = "https://www.2kdetailing.opole.pl";
+
+function resolveImageSrc(img, fallback = "/og/logo-2kdetailing-opole.png") {
+  if (!img) return fallback;
+  if (typeof img === "string") {
+    if (img.startsWith("/") || img.startsWith("http")) return img;
+    return `/images/${img}`;
+  }
+  return img.src || fallback;
+}
+
 export async function generateStaticParams() {
   const dir = path.join(process.cwd(), "content", "posts");
   const files = await fs.readdir(dir);
@@ -23,6 +34,11 @@ export async function generateMetadata({ params }) {
     const seoTitle = mod?.meta?.seoTitle || title;
     const seoDesc = mod?.meta?.seoDescription || description;
 
+    const ogImage = resolveImageSrc(
+      mod.meta.hero || mod.meta.dynamicImage || mod.meta.image,
+      "/og/logo-2kdetailing-opole.png",
+    );
+
     const url = `/blog/${slug}`;
     return {
       title: seoTitle,
@@ -34,7 +50,7 @@ export async function generateMetadata({ params }) {
         description: seoDesc,
         images: [
           {
-            url: mod.meta.hero || "/og/logo-2kdetailing-opole.png",
+            url: ogImage,
             width: 1200,
             height: 630,
             alt: title,
@@ -57,7 +73,14 @@ export default async function BlogPostPage({ params }) {
     return notFound();
   }
 
-  const { title, description, date, hero } = mod.meta;
+  const { title, description, date } = mod.meta;
+  const resolvedHero = resolveImageSrc(
+    mod.meta.hero || mod.meta.dynamicImage || mod.meta.image,
+    "/og/logo-2kdetailing-opole.png",
+  );
+  const absoluteImageUrl = resolvedHero.startsWith("http")
+    ? resolvedHero
+    : `${BASE_URL}${resolvedHero}`;
 
   const blogJsonLd = {
     "@context": "https://schema.org",
@@ -65,7 +88,8 @@ export default async function BlogPostPage({ params }) {
     headline: title,
     description: description,
     datePublished: date,
-    image: `https://www.2kdetailing.opole.pl${hero}`,
+    dateModified: date,
+    image: absoluteImageUrl,
     author: {
       "@type": "Organization",
       name: "2K Auto Detailing Opole",
@@ -109,14 +133,8 @@ export default async function BlogPostPage({ params }) {
   const Content = mod.default;
   const meta = mod.meta;
 
-  const getImageSrc = (img) => {
-    if (!img) return "/2k-logo-black-biale-tlo.png";
-    if (typeof img === "string") {
-      if (img.startsWith("/") || img.startsWith("http")) return img;
-      return `/images/${img}`;
-    }
-    return img.src;
-  };
+  const getImageSrc = (img) =>
+    resolveImageSrc(img, "/2k-logo-black-biale-tlo.png");
 
   const imageSrc = getImageSrc(meta.dynamicImage || meta.image);
 

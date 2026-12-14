@@ -73,6 +73,19 @@ export const realizationsData = [
   {
     id: "korekta-lakieru",
     description: "Korekta lakieru",
+    seoDescription:
+      "Galeria realizacji korekty lakieru w 2K Auto Detailing Opole. Zobacz efekty jedno- i wieloetapowego polerowania lakieru przed i po w naszym studiu.",
+    serviceHref: "/oferta/korekta-lakieru",
+    serviceLabel: "Zobacz ofertę: Korekta lakieru Opole",
+    intro: [
+      "W tej galerii prezentujemy wybrane realizacje maszynowej korekty lakieru wykonane w naszym studiu przy ul. Prószkowskiej 43 w Opolu. Na zdjęciach widać m.in. Mazdę CX-5 w wymagającym kolorze Soul Red, Forda Focusa ST, Lexusa IS, Mercedesa Klasy C (W205), Audi A4 B8, Hondę CR-V oraz klasycznego Seata Marbellę w zestawieniu 50/50 przed i po polerowaniu.",
+      "Każdą korektę lakieru rozpoczynamy od wieloetapowego mycia detailingowego, dekontaminacji chemicznej i glinkowania, a następnie dobieramy kombinację padów i past polerskich pod twardość konkretnego lakieru. Dzięki pracy pod lampami inspekcyjnymi usuwamy zarysowania, hologramy i oksydację, przywracając głębię koloru oraz czyste, lustrzane odbicie bez maskowania wypełniaczami.",
+    ],
+    highlights: [
+      "Jednoetapowe odświeżenie (One Step) i wieloetapowa korekta lakieru pod lampami inspekcyjnymi",
+      "Bezpieczne polerowanie zarówno miękkich lakierów japońskich (Mazda, Lexus, Honda), jak i twardych niemieckich (Audi, Mercedes)",
+      "Możliwość bezpośredniego zabezpieczenia wypolerowanego lakieru powłoką ceramiczną lub folią PPF",
+    ],
     images: [
       korektaMazdaCX5Przod,
       korektaMazdaCX5Bok,
@@ -103,6 +116,19 @@ export const realizationsData = [
   {
     id: "powloka-ceramiczna",
     description: "Powłoka ceramiczna",
+    seoDescription:
+      "Galeria realizacji aplikacji powłok ceramicznych i elastomerowych w 2K Auto Detailing Opole. Zobacz szklisty blask i ochronę lakieru aut z naszego studia.",
+    serviceHref: "/oferta/powloka-ceramiczna",
+    serviceLabel: "Zobacz ofertę: Powłoka ceramiczna Opole",
+    intro: [
+      "Poniżej znajdziesz zdjęcia samochodów zabezpieczonych powłokami ceramicznymi i elastomerowymi w studiu 2K Auto Detailing w Opolu. Wśród realizacji prezentujemy m.in. Mercedesa Klasy S (W222), Mercedesa Klasy C, Lexusa LBX i IS, Teslę Model Y, Jaguara XE, Peugeota 508, Hondę CR-V, Toyotę C-HR, Skodę Rapid, Forthinga U-Tour oraz klasyczną Mazdę MX-5 NA.",
+      "Aplikacja powłoki ochronnej zawsze poprzedzona jest pełnym przygotowaniem karoserii – dekontaminacją, korektą lub odświeżeniem lakieru oraz sterylnym odtłuszczeniem powierzchni. Dzięki temu ceramika trwale wiąże się z lakierem, nadając mu szklisty połysk, silną hydrofobowość oraz realną barierę przed promieniowaniem UV, solą drogową i chemią.",
+    ],
+    highlights: [
+      "Certyfikowane powłoki ceramiczne i elastomerowe o trwałości do 3–5 lat (m.in. Cleantle, Aqua, Ultracoat)",
+      "Zabezpieczenie aut fabrycznie nowych prosto z salonu oraz pojazdów po wieloetapowej korekcie lakieru",
+      "Łatwiejsze bieżące mycie, mniejsze przywieranie brudu i intensywna głębia koloru przez cały rok",
+    ],
     images: [
       powlokaMercedesSPrzod,
       powlokaMercedesSStudio,
@@ -142,6 +168,19 @@ export const realizationsData = [
   {
     id: "folia-ppf",
     description: "Folia PPF",
+    seoDescription:
+      "Galeria realizacji oklejania folią ochronną PPF w 2K Auto Detailing Opole. Zobacz m.in. matowe BMW M4 G82 oraz ochronę lakieru przed odpryskami.",
+    serviceHref: "/oferta/folia-ppf",
+    serviceLabel: "Zobacz ofertę: Folia PPF Opole",
+    intro: [
+      "W galerii folii PPF pokazujemy realizacje z naszego opolskiego studia, w tym wymagające zabezpieczenie BMW M4 G82 Coupé. Bezbarwna poliuretanowa folia ochronna PPF to najskuteczniejsza dostępna na rynku tarcza chroniąca fabryczny lakier przed odpryskami kamieni, piaskowaniem na autostradzie oraz otarciami parkingowymi.",
+      "Folię docinamy precyzyjnie pod konkretny model pojazdu i zawijamy na krawędziach tam, gdzie pozwala na to konstrukcja elementu, aby zabezpieczenie pozostało niemal niewidoczne. Dzięki warstwie samoregenerującej drobne rysy powstające podczas codziennego użytkowania znikają pod wpływem ciepła.",
+    ],
+    highlights: [
+      "Pakiety PPF Bikini, Full Front, Full Body oraz zabezpieczenie samych reflektorów i stref wrażliwych",
+      "Folie w wykończeniu połysk oraz mat/satyna z funkcją samoregeneracji pod wpływem ciepła",
+      "Ochrona mechaniczna przed kamieniami, solą drogową, owadami i zarysowaniami eksploatacyjnymi",
+    ],
     images: [ppf1, ppfBMWM4Studio, ppfBMWM4Przod, ppfBMWM4Tyl],
     image: ppf1,
     largeImage: ppf1,
@@ -153,6 +192,19 @@ export const realizationsData = [
   {
     id: "pranie-tapicerki",
     description: "Pranie tapicerki",
+    seoDescription:
+      "Galeria efektów prania tapicerki samochodowej w 2K Auto Detailing Opole. Zobacz porównanie przed i po czyszczeniu ekstrakcyjnym foteli i wnętrza auta.",
+    serviceHref: "/oferta/pranie-tapicerki",
+    serviceLabel: "Zobacz ofertę: Pranie tapicerki Opole",
+    intro: [
+      "Zdjęcia przed i po praniu tapicerki pokazują realną różnicę, jaką daje profesjonalne czyszczenie ekstrakcyjne w 2K Auto Detailing w Opolu. Usuwamy wieloletnie zabrudzenia, zacieki po napojach, plamy organiczne oraz nieprzyjemne zapachy z foteli materiałowych, kanapy, boczków drzwiowych i wykładziny podłogowej.",
+      "Każdy materiał najpierw dokładnie odkurzamy i diagnozujemy, a następnie dobieramy bezpieczny prespray, przeprowadzamy szczotkowanie i wielokrotne płukanie ekstrakcyjne do czystej wody. Na życzenie wykonujemy również ozonowanie kabiny i impregnację tkanin chroniącą przed kolejnymi zabrudzeniami.",
+    ],
+    highlights: [
+      "Dogłębne pranie ekstrakcyjne foteli, kanapy, bagażnika oraz wykładzin bez przemaczania gąbek",
+      "Bezpieczna chemia rozpuszczająca plamy, tłuszcz i alergeny bez ryzyka odbarwień materiału",
+      "Opcjonalna impregnacja tapicerki i ozonowanie usuwające zapach dymu tytoniowego oraz wilgoci",
+    ],
     images: [tapicerkaPo, tapicerkaPrzed],
     image: tapicerkaPo,
     largeImage: tapicerkaPo,
@@ -164,6 +216,19 @@ export const realizationsData = [
   {
     id: "renowacja-skor",
     description: "Renowacja skór",
+    seoDescription:
+      "Galeria realizacji renowacji i czyszczenia tapicerki skórzanej w 2K Auto Detailing Opole. Praca na systemach Colourlock – przywracanie matu i miękkości skór.",
+    serviceHref: "/oferta/renowacja-skor",
+    serviceLabel: "Zobacz ofertę: Renowacja skór Opole",
+    intro: [
+      "Prezentowana realizacja pokazuje pracę nad tapicerką skórzaną w naszym studiu 2K Auto Detailing w Opolu. Specjalizujemy się zarówno w bezpiecznym czyszczeniu i matowieniu zabrudzonej, wyświeconej skóry, jak i w lokalnej renowacji przetartych boczków foteli, kierownic oraz podłokietników.",
+      "Pracujemy na renomowanych systemach do pielęgnacji i farbowania skór (m.in. Colourlock). Po oczyszczeniu porów i ewentualnym uzupełnieniu ubytków dobieramy kolor oraz zabezpieczamy tapicerkę matowym impregnatem chroniącym przed ścieraniem i barwnikami z odzieży.",
+    ],
+    highlights: [
+      "Delikatne czyszczenie tapicerki skórzanej przywracające fabryczny, elegancki mat bez efektu tłustego połysku",
+      "Naprawa przetarć, spękań i odbarwień na fotelach oraz elementach wnętrza systemem Colourlock",
+      "Końcowa impregnacja zmiękczająca skórę i ograniczająca jej wysychanie oraz pękanie",
+    ],
     images: [skory1],
     image: skory1,
     largeImage: skory1,
@@ -175,6 +240,19 @@ export const realizationsData = [
   {
     id: "regeneracja-reflektorow",
     description: "Polerowanie reflektorów",
+    seoDescription:
+      "Galeria przed i po polerowaniu reflektorów samochodowych w 2K Auto Detailing Opole. Zobacz efekty usuwania żółtego nalotu i zmatowień kloszy z ochroną UV.",
+    serviceHref: "/oferta/regeneracja-reflektorow",
+    serviceLabel: "Zobacz ofertę: Polerowanie reflektorów Opole",
+    intro: [
+      "W tej galerii zobaczysz autentyczne zdjęcia przed i po polerowaniu reflektorów samochodowych w studiu 2K Auto Detailing w Opolu, m.in. na Renault Laguna Coupé, Mercedesie oraz Oplu. Zmatowiałe, pożółkłe od zewnątrz klosze z poliwęglanu znacząco ograniczają zasięg świateł nocą i potrafią być przyczyną negatywnego wyniku badania technicznego.",
+      "Wykonujemy wieloetapowe szlifowanie na mokro, maszynowe polerowanie do pełnej przejrzystości oraz obowiązkowe zabezpieczenie powłoką UV lub bezbarwną folią ochronną PPF. Usługa dotyczy wyłącznie zewnętrznej powierzchni klosza – bez rozklejania lamp i ingerencji w ich szczelność.",
+    ],
+    highlights: [
+      "Wyraźna poprawa przejrzystości kloszy, zasięgu świateł i granicy światłocienia przed przeglądem",
+      "Trwałe zabezpieczenie wypolerowanych lamp powłoką z filtrem UV lub folią ochronną PPF",
+      "Szybki czas realizacji (1,5–2,5 godz.) bez demontażu i rozklejania reflektorów",
+    ],
     images: [
       reflektorLagunaPorownanie,
       reflektor1,
@@ -192,6 +270,19 @@ export const realizationsData = [
   {
     id: "przyciemnianie-szyb",
     description: "Przyciemnianie szyb",
+    seoDescription:
+      "Galeria realizacji przyciemniania szyb w 2K Auto Detailing Opole. Estetyczny montaż markowych folii przeciwsłonecznych z redukcją UV i nagrzewania.",
+    serviceHref: "/oferta/przyciemnianie-szyb",
+    serviceLabel: "Zobacz ofertę: Przyciemnianie szyb Opole",
+    intro: [
+      "Poniższe zdjęcia przedstawiają realizacje przyciemniania szyb samochodowych w studiu 2K Auto Detailing w Opolu (m.in. BMW serii 3 Touring oraz inne auta klientów). Dobieramy stopień przyciemnienia indywidualnie do oczekiwań kierowcy i stylu nadwozia – od subtelnego przyciemnienia fabrycznego po głęboką czerń zwiększającą prywatność pasażerów.",
+      "Montujemy wyłącznie sprawdzone folie przeciwsłoneczne o wysokiej przejrzystości optycznej od wewnątrz, które blokują promieniowanie UV, ograniczają nagrzewanie wnętrza latem oraz chronią tapicerkę przed płowieniem. Staranna aplikacja w czystym studiu eliminuje pęcherze powietrza i odklejające się krawędzie.",
+    ],
+    highlights: [
+      "Precyzyjny montaż bez pęcherzyków, załamań i prześwitów na krawędziach szyb",
+      "Skuteczna redukcja promieniowania UV i niższa temperatura w kabinie podczas upałów",
+      "Różne stopnie przyciemnienia dopasowane do przepisów i charakteru samochodu",
+    ],
     images: [szybyRealizacja, szyby3, szyby4, szyby1, szyby2],
     image: szybyRealizacja,
     largeImage: szybyRealizacja,

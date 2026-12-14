@@ -12,7 +12,7 @@ export const meta = {
   id: 8,
   slug: "czyszczenie-wnetrza-samochodu-opole",
   title: "Kompleksowe Czyszczenie Samochodu i Pranie Tapicerki",
-  seoTitle: "Czyszczenie Wnętrza Samochodu Opole",
+  seoTitle: "Czyszczenie Wnętrza – Poradnik",
   subtitle: "CZYSTOŚĆ I ŚWIEŻOŚĆ WNĘTRZA",
   date: "2026-06-09",
   image: "/czyszczenie-wnetrza-samochodu-opole.jpg",

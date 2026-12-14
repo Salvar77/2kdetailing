@@ -366,3 +366,106 @@
     right: 2.4rem;
   }
 }
+
+.seoDetails {
+  padding: 3.5rem 1.6rem 5rem;
+  background-color: $dark-smooth;
+  color: $white-smooth;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+
+  &__inner {
+    max-width: 96rem;
+    margin: 0 auto;
+    padding: 3rem 2.4rem;
+    border-radius: 1.2rem;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+
+    @media (min-width: 768px) {
+      padding: 4rem;
+    }
+
+    h2 {
+      font-size: 2.4rem;
+      font-weight: 700;
+      margin-bottom: 1.8rem;
+      color: $white-smooth;
+
+      @media (min-width: 768px) {
+        font-size: 2.8rem;
+      }
+    }
+
+    p {
+      font-size: 1.6rem;
+      line-height: 1.75;
+      color: rgba($white-smooth, 0.86);
+      margin-bottom: 1.4rem;
+    }
+  }
+
+  &__list {
+    margin: 2rem 0 2.6rem;
+    padding-left: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+
+    li {
+      font-size: 1.55rem;
+      line-height: 1.6;
+      color: rgba($white-smooth, 0.9);
+
+      &::marker {
+        color: $red-main;
+      }
+    }
+  }
+
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.2rem;
+    margin-top: 1rem;
+  }
+
+  &__primaryLink,
+  &__secondaryLink {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.1rem 2rem;
+    border-radius: 0.6rem;
+    font-size: 1.5rem;
+    font-weight: 600;
+    transition:
+      background-color 0.25s ease,
+      border-color 0.25s ease,
+      transform 0.2s ease;
+
+    &:hover {
+      transform: translateY(-2px);
+    }
+  }
+
+  &__primaryLink {
+    background-color: $red-main;
+    color: $white-smooth;
+    border: 1px solid $red-main;
+
+    &:hover {
+      background-color: $new-red;
+      border-color: $new-red;
+    }
+  }
+
+  &__secondaryLink {
+    background-color: rgba(255, 255, 255, 0.06);
+    color: $white-smooth;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+
+    &:hover {
+      border-color: $red-main;
+    }
+  }
+}

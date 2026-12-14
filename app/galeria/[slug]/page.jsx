@@ -1,18 +1,13 @@
 import { notFound } from "next/navigation";
+import Link from "next/link";
 import { realizationsData } from "../realizationsData";
 import GaleriaClient from "./GaleriaClient";
+import classes from "./page.module.scss";
 
 export async function generateStaticParams() {
   if (!realizationsData || !Array.isArray(realizationsData)) {
-    console.error(
-      "realizationsData nie jest tablicą lub jest niezdefiniowane w generateStaticParams",
-    );
     return [];
   }
-  console.log(
-    "generateStaticParams - identyfikatory realizacji:",
-    realizationsData.map((r) => r.id),
-  );
 
   return realizationsData.map((realization) => ({
     slug: realization.id,
@@ -23,7 +18,6 @@ export async function generateMetadata({ params }) {
   const { slug } = await params;
 
   if (!slug) {
-    console.log("generateMetadata - slug jest niezdefiniowany.");
     return {
       title: "Nie znaleziono strony",
       description: "Brak identyfikatora realizacji.",
@@ -35,9 +29,6 @@ export async function generateMetadata({ params }) {
   );
 
   if (!realization) {
-    console.log(
-      `generateMetadata - Nie znaleziono realizacji dla sluga: ${slug}`,
-    );
     return {
       title: "Nie znaleziono strony",
       description: "Strona, której szukasz, nie istnieje.",
@@ -60,7 +51,9 @@ export async function generateMetadata({ params }) {
       : 630;
 
   const title = `Galeria: ${realization.description}`;
-  const description = `Szczegółowa galeria zdjęć z realizacji usługi: ${realization.description} w 2K Auto Detailing w Opolu.`;
+  const description =
+    realization.seoDescription ||
+    `Szczegółowa galeria zdjęć z realizacji usługi: ${realization.description} w 2K Auto Detailing w Opolu.`;
 
   const url = `/galeria/${slug}`;
 
@@ -88,9 +81,6 @@ export default async function GaleriaStronaPage({ params }) {
   const { slug } = await params;
 
   if (!slug) {
-    console.log(
-      "GaleriaStronaPage - slug jest niezdefiniowany, wywołuję notFound().",
-    );
     notFound();
   }
 
@@ -99,9 +89,6 @@ export default async function GaleriaStronaPage({ params }) {
   );
 
   if (!realization) {
-    console.log(
-      `GaleriaStronaPage - Nie znaleziono realizacji dla sluga: ${slug}, wywołuję notFound().`,
-    );
     notFound();
   }
 
@@ -131,12 +118,50 @@ export default async function GaleriaStronaPage({ params }) {
   };
 
   return (
-    <>
+    <main>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
       <GaleriaClient realization={realization} />
-    </>
+
+      {realization.intro && (
+        <section className={classes.seoDetails}>
+          <div className={classes.seoDetails__inner}>
+            <h2>
+              {realization.description} – realizacje 2K Auto Detailing Opole
+            </h2>
+            {realization.intro.map((paragraph, idx) => (
+              <p key={idx}>{paragraph}</p>
+            ))}
+
+            {realization.highlights && realization.highlights.length > 0 && (
+              <ul className={classes.seoDetails__list}>
+                {realization.highlights.map((item, idx) => (
+                  <li key={idx}>{item}</li>
+                ))}
+              </ul>
+            )}
+
+            <div className={classes.seoDetails__actions}>
+              {realization.serviceHref && (
+                <Link
+                  href={realization.serviceHref}
+                  className={classes.seoDetails__primaryLink}
+                >
+                  {realization.serviceLabel || `Sprawdź usługę: ${realization.description}`}
+                </Link>
+              )}
+              <Link href="/cennik" className={classes.seoDetails__secondaryLink}>
+                Sprawdź cennik
+              </Link>
+              <Link href="/kontakt" className={classes.seoDetails__secondaryLink}>
+                Umów bezpłatną wycenę
+              </Link>
+            </div>
+          </div>
+        </section>
+      )}
+    </main>
   );
 }

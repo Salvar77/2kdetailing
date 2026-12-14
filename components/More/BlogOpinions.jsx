@@ -2,7 +2,7 @@ import React from "react";
 import classes from "./BlogOpinions.module.scss";
 import { FaStar } from "react-icons/fa";
 
-const ALL_OPINIONS = [
+export const ALL_OPINIONS = [
   {
     name: "Krzysztof Kowal",
     service: "Powłoka ceramiczna",

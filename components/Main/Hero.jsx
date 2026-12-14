@@ -15,6 +15,7 @@ const slides = [
     id: 1,
     title1: "2K Auto Detailing Opole",
     title2: "Korekta lakieru - Powłoka ceramiczna",
+    alt: "2K Auto Detailing Opole – Korekta lakieru i powłoka ceramiczna",
     description: "Profesjonalny auto detailing w Opolu",
     image: HeroImage,
     link: "/galeria/korekta-lakieru",
@@ -30,6 +31,7 @@ const slides = [
       </>
     ),
     title2: "",
+    alt: "Korekta lakieru Opole – maszynowe polerowanie lakieru w 2K Auto Detailing",
     description: "Przywracamy fabryczną głębię koloru i usuwamy 95% zarysowań.",
     image: KorektaImg,
     link: "/oferta/korekta-lakieru",
@@ -44,6 +46,7 @@ const slides = [
       </>
     ),
     title2: "",
+    alt: "Powłoka ceramiczna Opole – ochrona lakieru i głęboki blask w 2K Auto Detailing",
     description: "Najnowocześniejsze powłoki 9H chroniące przed chemią i UV.",
     image: CeramikaImg,
     link: "/oferta/powloka-ceramiczna",
@@ -58,6 +61,7 @@ const slides = [
       </>
     ),
     title2: "",
+    alt: "Folia ochronna PPF Opole – bezbarwna ochrona lakieru w 2K Auto Detailing",
     description:
       "Samoregenerująca folia chroniąca przed odpryskami i zarysowaniami.",
     image: PPFImg,
@@ -95,7 +99,7 @@ const Hero = () => {
           <div className={classes.imageWrapper}>
             <Image
               src={slides[current].image}
-              alt={slides[current].title1}
+              alt={slides[current].alt}
               fill
               style={{
                 objectFit: "cover",

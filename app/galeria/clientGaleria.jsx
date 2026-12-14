@@ -23,7 +23,14 @@ const Galeria = () => {
   return (
     <main className={classes.background}>
       <section id="galeria" className={classes.realizations}>
-        <h1>Galeria</h1>
+        <h1>Galeria realizacji 2K Auto Detailing Opole</h1>
+        <p className={classes.realizations__intro}>
+          Wybierz kategorię, aby obejrzeć autentyczne zdjęcia samochodów przed i
+          po wizycie w naszym studiu przy ul. Prószkowskiej 43 w Opolu – od
+          korekty lakieru i powłok ceramicznych, przez folię PPF i przyciemnianie
+          szyb, aż po polerowanie reflektorów, pranie tapicerki oraz renowację
+          skór.
+        </p>
         <motion.div
           variants={staggerContainer(0.2, 0.3)}
           initial="hidden"

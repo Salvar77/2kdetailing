@@ -1,4 +1,4 @@
-import { readdirSync, statSync } from "fs";
+import { readdirSync, readFileSync } from "fs";
 import { join } from "path";
 
 const BASE_URL = "https://www.2kdetailing.opole.pl";
@@ -61,6 +61,8 @@ const staticRoutes = [
   { path: "/polityka-prywatnosci", priority: 0.1, changeFrequency: "yearly" },
 ];
 
+const SITE_LAST_MODIFIED = new Date("2026-12-14T00:00:00.000Z");
+
 function getBlogSlugs() {
   try {
     const postsDir = join(process.cwd(), "content", "posts");
@@ -76,10 +78,14 @@ function getBlogSlugs() {
       .map((f) => {
         const slug = f.replace(/\.(jsx|tsx|mdx|md)$/, "");
         const filePath = join(postsDir, f);
-        const stats = statSync(filePath);
+        const content = readFileSync(filePath, "utf8");
+        const dateMatch = content.match(/date:\s*["'](\d{4}-\d{2}-\d{2})["']/);
+        const lastModified = dateMatch
+          ? new Date(`${dateMatch[1]}T00:00:00.000Z`)
+          : SITE_LAST_MODIFIED;
         return {
           slug,
-          lastModified: stats.mtime,
+          lastModified,
         };
       });
   } catch {
@@ -98,13 +104,11 @@ const gallerySlugs = [
   "przyciemnianie-szyb",
 ];
 
-const SITE_LAST_MODIFIED = new Date("2026-12-06T00:00:00.000Z");
-
 export default function sitemap() {
   // Statyczne trasy (stała data zamiast new Date(), żeby każdy build nie resetował lastmod)
   const staticEntries = staticRoutes.map(
     ({ path, priority, changeFrequency }) => ({
-      url: `${BASE_URL}${path}`,
+      url: path === "/" ? BASE_URL : `${BASE_URL}${path}`,
       lastModified: SITE_LAST_MODIFIED,
       changeFrequency,
       priority,

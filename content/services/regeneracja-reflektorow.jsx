@@ -4,7 +4,7 @@ import classes from "../../app/oferta/[slug]/page.module.scss";
 
 export const meta = {
   title: "Polerowanie Reflektorów Opole",
-  seoTitle: "Polerowanie Reflektorów Samochodowych",
+  seoTitle: "Polerowanie Reflektorów Opole",
   description:
     "Profesjonalne polerowanie reflektorów samochodowych w Opolu z ochroną UV lub folią PPF. Usuwamy żółty nalot i zmatowienia kloszy przed przeglądem.",
   hero: "/images/regeneracja-reflektorow-opole-polerowanie-lamp-przed-po.webp",

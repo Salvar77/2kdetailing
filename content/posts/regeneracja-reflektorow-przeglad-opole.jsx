@@ -18,7 +18,7 @@ export const meta = {
   id: 10,
   slug: "regeneracja-reflektorow-przeglad-opole",
   title: "Polerowanie reflektorów przed przeglądem – czy auto przejdzie?",
-  seoTitle: "Polerowanie Reflektorów Opole",
+  seoTitle: "Polerowanie Reflektorów – Przegląd",
   subtitle: "REFLEKTORY, PRZEGLĄD I JAZDA PO ZMROKU",
   date: "2026-10-05",
   hero: reflektorImg1.src,
