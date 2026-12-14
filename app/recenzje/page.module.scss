@@ -94,12 +94,15 @@
 }
 
 .grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 28rem), 1fr));
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   gap: 2rem;
 }
 
 .card {
+  flex: 1 1 min(100%, 32rem);
+  max-width: 37rem;
   background: rgba($white-smooth, 0.04);
   border: 1px solid rgba($white-smooth, 0.1);
   border-top: 3px solid $red-main;

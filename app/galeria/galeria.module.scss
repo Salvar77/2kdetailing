@@ -22,19 +22,10 @@
   h1 {
     text-align: center;
     font-size: 2.6rem;
-    margin: 2rem 0 1.2rem;
+    margin: 2rem 0;
     color: $white-smooth;
     padding-top: 1rem;
     text-shadow: 0.2rem 0.2rem 0.4rem rgba($white-smooth, 0.15);
-  }
-
-  &__intro {
-    max-width: 78rem;
-    margin: 0 auto 2.8rem;
-    text-align: center;
-    font-size: 1.6rem;
-    line-height: 1.65;
-    color: rgba($white-smooth, 0.9);
   }
 
   &__wrapper {
@@ -188,5 +179,20 @@
         transform: scale(1) translateZ(20px);
       }
     }
+  }
+}
+
+.galleryInfo {
+  background-color: $dark-smooth;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 2.8rem 2rem;
+  text-align: center;
+
+  p {
+    max-width: 82rem;
+    margin: 0 auto;
+    font-size: 1.55rem;
+    line-height: 1.65;
+    color: rgba($white-smooth, 0.82);
   }
 }

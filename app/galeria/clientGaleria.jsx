@@ -21,32 +21,36 @@ const Galeria = () => {
   }, []);
 
   return (
-    <main className={classes.background}>
-      <section id="galeria" className={classes.realizations}>
-        <h1>Galeria realizacji 2K Auto Detailing Opole</h1>
-        <p className={classes.realizations__intro}>
-          Wybierz kategorię, aby obejrzeć autentyczne zdjęcia samochodów przed i
-          po wizycie w naszym studiu przy ul. Prószkowskiej 43 w Opolu – od
-          korekty lakieru i powłok ceramicznych, przez folię PPF i przyciemnianie
-          szyb, aż po polerowanie reflektorów, pranie tapicerki oraz renowację
-          skór.
+    <main>
+      <div className={classes.background}>
+        <section id="galeria" className={classes.realizations}>
+          <h1>Galeria</h1>
+          <motion.div
+            variants={staggerContainer(0.2, 0.3)}
+            initial="hidden"
+            whileInView="show"
+            viewport={{ once: true, amount: 0.25 }}
+            className={classes.realizations__wrapper}
+          >
+            {realizationsData.map((realization, index) => (
+              <TiltedCard
+                key={realization.id}
+                realization={realization}
+                index={index}
+                isDesktop={isDesktop}
+              />
+            ))}
+          </motion.div>
+        </section>
+      </div>
+      <section className={classes.galleryInfo}>
+        <p>
+          Autentyczne realizacje studia 2K Auto Detailing przy ul. Prószkowskiej
+          43 w Opolu – korekta lakieru, powłoka ceramiczna, folia PPF,
+          przyciemnianie szyb, polerowanie reflektorów, pranie tapicerki oraz
+          renowacja skór. Wybierz kategorię powyżej, aby zobaczyć zdjęcia przed
+          i po.
         </p>
-        <motion.div
-          variants={staggerContainer(0.2, 0.3)}
-          initial="hidden"
-          whileInView="show"
-          viewport={{ once: true, amount: 0.25 }}
-          className={classes.realizations__wrapper}
-        >
-          {realizationsData.map((realization, index) => (
-            <TiltedCard
-              key={realization.id}
-              realization={realization}
-              index={index}
-              isDesktop={isDesktop}
-            />
-          ))}
-        </motion.div>
       </section>
     </main>
   );

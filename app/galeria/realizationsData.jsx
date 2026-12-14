@@ -217,7 +217,7 @@ export const realizationsData = [
     id: "renowacja-skor",
     description: "Renowacja skór",
     seoDescription:
-      "Galeria realizacji renowacji i czyszczenia tapicerki skórzanej w 2K Auto Detailing Opole. Praca na systemach Colourlock – przywracanie matu i miękkości skór.",
+      "Galeria realizacji renowacji i czyszczenia skór w 2K Auto Detailing Opole. System Colourlock – przywracanie matu i miękkości tapicerki skórzanej.",
     serviceHref: "/oferta/renowacja-skor",
     serviceLabel: "Zobacz ofertę: Renowacja skór Opole",
     intro: [

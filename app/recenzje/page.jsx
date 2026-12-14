@@ -7,7 +7,7 @@ import classes from "./page.module.scss";
 export const metadata = {
   title: "Opinie i Recenzje Klientów",
   description:
-    "Sprawdź zweryfikowane opinie i oceny klientów 2K Auto Detailing w Opolu. Zobacz recenzje korekty lakieru, powłok ceramicznych, folii PPF i detailingu wnętrza.",
+    "Sprawdź opinie klientów 2K Auto Detailing w Opolu. Poznaj oceny korekty lakieru, powłok ceramicznych, folii PPF i detailingu wnętrza.",
   alternates: { canonical: "/recenzje" },
   openGraph: {
     url: "/recenzje",
@@ -81,7 +81,7 @@ export default function RecenzjePage() {
       <section className={classes.opinionsSection}>
         <h2>Wybrane recenzje naszych klientów</h2>
         <div className={classes.grid}>
-          {ALL_OPINIONS.map((opinion, idx) => (
+          {ALL_OPINIONS.slice(0, 6).map((opinion, idx) => (
             <article key={`${opinion.name}-${idx}`} className={classes.card}>
               <div
                 className={classes.starsWrapper}
