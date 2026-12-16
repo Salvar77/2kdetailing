@@ -1,4 +1,5 @@
 import Link from "next/link";
+import AnimatedButton from "../components/More/AnimatedButton";
 import classes from "./not-found.module.scss";
 
 export const metadata = {
@@ -23,9 +24,9 @@ export default function NotFound() {
           Detailing Opole.
         </p>
         <div className={classes.actions}>
-          <Link href="/" className={classes.primaryBtn}>
+          <AnimatedButton href="/" className={classes.primaryBtn}>
             Strona główna
-          </Link>
+          </AnimatedButton>
           <Link href="/oferta" className={classes.secondaryBtn}>
             Zobacz ofertę
           </Link>

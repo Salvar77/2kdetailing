@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import { realizationsData } from "../realizationsData";
 import GaleriaClient from "./GaleriaClient";
+import AnimatedButton from "../../../components/More/AnimatedButton";
 import classes from "./page.module.scss";
 
 export async function generateStaticParams() {
@@ -145,12 +146,12 @@ export default async function GaleriaStronaPage({ params }) {
 
             <div className={classes.seoDetails__actions}>
               {realization.serviceHref && (
-                <Link
+                <AnimatedButton
                   href={realization.serviceHref}
                   className={classes.seoDetails__primaryLink}
                 >
                   {realization.serviceLabel || `Sprawdź usługę: ${realization.description}`}
-                </Link>
+                </AnimatedButton>
               )}
               <Link href="/cennik" className={classes.seoDetails__secondaryLink}>
                 Sprawdź cennik

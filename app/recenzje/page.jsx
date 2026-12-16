@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { FaStar } from "react-icons/fa";
 import ElfsightLazyWrapper from "../../components/More/ElfsightLazyWrapper";
+import AnimatedButton from "../../components/More/AnimatedButton";
 import { ALL_OPINIONS } from "../../components/More/BlogOpinions";
 import classes from "./page.module.scss";
 
@@ -61,14 +62,14 @@ export default function RecenzjePage() {
           szyb, aż po kompleksowy detailing wnętrza.
         </p>
         <div className={classes.actions}>
-          <a
+          <AnimatedButton
             href="https://share.google/yLOmKNkh9sSli75e4"
             target="_blank"
             rel="noopener noreferrer"
             className={classes.primaryBtn}
           >
             Zobacz wszystkie opinie w Google →
-          </a>
+          </AnimatedButton>
           <Link href="/oferta" className={classes.secondaryBtn}>
             Poznaj ofertę
           </Link>
