@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
+import { FaCheckCircle } from "react-icons/fa";
 import { realizationsData } from "../realizationsData";
 import GaleriaClient from "./GaleriaClient";
 import AnimatedButton from "../../../components/More/AnimatedButton";
@@ -129,20 +130,32 @@ export default async function GaleriaStronaPage({ params }) {
       {realization.intro && (
         <section className={classes.seoDetails}>
           <div className={classes.seoDetails__inner}>
-            <h2>
-              {realization.description} – realizacje 2K Auto Detailing Opole
-            </h2>
-            {realization.intro.map((paragraph, idx) => (
-              <p key={idx}>{paragraph}</p>
-            ))}
-
-            {realization.highlights && realization.highlights.length > 0 && (
-              <ul className={classes.seoDetails__list}>
-                {realization.highlights.map((item, idx) => (
-                  <li key={idx}>{item}</li>
+            <div className={classes.seoDetails__grid}>
+              <div className={classes.seoDetails__copy}>
+                <h2>
+                  {realization.description} – realizacje 2K Auto Detailing Opole
+                </h2>
+                {realization.intro.map((paragraph, idx) => (
+                  <p key={idx}>{paragraph}</p>
                 ))}
-              </ul>
-            )}
+              </div>
+
+              {realization.highlights && realization.highlights.length > 0 && (
+                <div className={classes.seoDetails__highlightsBox}>
+                  <ul className={classes.seoDetails__list}>
+                    {realization.highlights.map((item, idx) => (
+                      <li key={idx}>
+                        <FaCheckCircle
+                          className={classes.seoDetails__checkIcon}
+                          aria-hidden="true"
+                        />
+                        <span>{item}</span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+            </div>
 
             <div className={classes.seoDetails__actions}>
               {realization.serviceHref && (
@@ -153,12 +166,14 @@ export default async function GaleriaStronaPage({ params }) {
                   {realization.serviceLabel || `Sprawdź usługę: ${realization.description}`}
                 </AnimatedButton>
               )}
-              <Link href="/cennik" className={classes.seoDetails__secondaryLink}>
-                Sprawdź cennik
-              </Link>
-              <Link href="/kontakt" className={classes.seoDetails__secondaryLink}>
-                Umów bezpłatną wycenę
-              </Link>
+              <div className={classes.seoDetails__secondaryGroup}>
+                <Link href="/cennik" className={classes.seoDetails__secondaryLink}>
+                  Sprawdź cennik
+                </Link>
+                <Link href="/kontakt" className={classes.seoDetails__secondaryLink}>
+                  Umów bezpłatną wycenę
+                </Link>
+              </div>
             </div>
           </div>
         </section>
